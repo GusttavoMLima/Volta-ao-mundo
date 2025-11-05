@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra informações sobre o Japão, como população, capital, área geográfica, economia e cultura.">
+    <title>Informações sobre o Japão</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="Imagens/Bandeira.jpg" type="image/png">
+    <!-- Link para o Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe4e1;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 15px 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: #ff69b4;
+            color: #fff;
+        }
+        
+        main {
+            margin-top: 120px;
+            padding: 20px;
+        }
+        .info-section {
+            background-color: #fff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .info-section h1 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .info-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        .info-card i {
+            font-size: 40px;
+            color: #ff69b4;
+            margin-bottom: 15px;
+        }
+        .info-card h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        .info-card p {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        .info-card a {
+            text-decoration: none;
+            color: #ff69b4;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+            transition: color 0.3s;
+        }
+        .info-card a:hover {
+            color: #333;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #f1f1f1;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+        footer p {
+            margin: 0;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+            .info-cards {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Descubra o Japão</div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Início</a></li>
+                    <li><a href="cultura.html">Cultura</a></li>
+                    <li><a href="culinaria.html">Culinária</a></li>
+                    <li><a href="tecnologia.html">Tecnologia</a></li>
+                    <li><a href="turismo.html">Turismo</a></li>
+                    <li><a href="curiosidades.html">Curiosidades</a></li>
+                    <li><a href="informacoes.html">Informações</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="info-section">
+            <h1>Informações sobre o Japão</h1>
+            <div class="info-cards">
+                <div class="info-card">
+                    <i class="fas fa-users"></i>
+                    <h2>População</h2>
+                    <p>O Japão tem uma população estimada em 125 milhões de pessoas.</p>
+                    <a href="populacao.html">Saiba mais</a>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-city"></i>
+                    <h2>Capital</h2>
+                    <p>Tóquio é a capital do Japão, com mais de 9 milhões de habitantes.</p>
+                    <a href="capital.html">Saiba mais</a>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map"></i>
+                    <h2>Área Geográfica</h2>
+                    <p>O Japão é um arquipélago de 14.125 ilhas, com uma área total de 377.975 km².</p>
+                    <a href="area.html">Saiba mais</a>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-comment-alt"></i>
+                    <h2>Idioma</h2>
+                    <p>O idioma oficial do Japão é o japonês, utilizando kanji, hiragana e katakana.</p>
+                    <a href="idioma.html">Saiba mais</a>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h2>Economia</h2>
+                    <p>A economia japonesa é a terceira maior do mundo, destacando-se nas indústrias automotiva e tecnológica.</p>
+                    <a href="economia.html">Saiba mais</a>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-heart"></i>
+                    <h2>Cultura</h2>
+                    <p>O Japão mistura tradições antigas com inovações modernas, como anime e a cerimônia do chá.</p>
+                    <a href="cultura.html">Saiba mais</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Descubra o Japão. Desenvolvido por Gustavo.</p>
+    </footer>
+</body>
+</html>
+

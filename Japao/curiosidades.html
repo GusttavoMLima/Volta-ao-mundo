@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curiosidades</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="Imagens/Bandeira.jpg" type="image/png">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe4e1;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+        header nav ul {
+            display: flex;
+            gap: 15px;
+            list-style: none;
+            padding: 10px;
+            margin: 0;
+        }
+        header nav ul li a {
+            text-decoration: none;
+            color: #333;
+        }
+        main {
+            padding: 40px 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin: 100px 20px 20px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+        section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .item img {
+            width: 100%;
+            max-width: 250px;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .item .text-content h3 {
+            margin: 10px 0;
+            font-size: 1.2rem;
+            color: #000;
+        }
+        footer {
+            text-align: center;
+            background-color: #f1f1f1;
+            padding: 20px 0;
+            margin-top: 40px;
+            box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
+        }
+        footer p {
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            header nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Descubra o Japão</div>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Início</a></li>
+                    <li><a href="cultura.html">Cultura</a></li>
+                    <li><a href="culinaria.html">Culinária</a></li>
+                    <li><a href="tecnologia.html">Tecnologia</a></li>
+                    <li><a href="turismo.html">Turismo</a></li>
+                    <li><a href="curiosidades.html">Curiosidades</a></li>
+                    <li><a href="informacoes.html">Informações</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <h1>Curiosidades</h1>
+        <section>
+            <div class="item">
+                <img src="Imagens/studio.jpg" alt="Studio Ghibli" />
+                <div class="text-content">
+                    <h3>Studio Ghibli</h3>
+                    <p>Um dos estúdios de animação mais respeitados do mundo, o Studio Ghibli criou clássicos como "Meu Amigo Totoro", "A Viagem de Chihiro" e "O Castelo Animado", que encantam gerações com suas histórias mágicas e personagens memoráveis.</p>
+                </div>
+            </div>
+            
+            
+            <div class="item">
+                <img src="Imagens/vendas.jpg" alt="Vending Machines" />
+                <div class="text-content">
+                    <h3>Vending Machines</h3>
+                    <p>Com mais de 5 milhões de máquinas no Japão, elas vendem de tudo, desde bebidas até itens inusitados, como roupas e gadgets.</p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="Imagens/supra.jpg" alt="Carros e JDM" />
+                <div class="text-content">
+                    <h3>Carros e JDM</h3>
+                    <p>O Japão é famoso pelo mercado automotivo, com marcas como Toyota e Nissan dominando o mundo. O estilo JDM (Japanese Domestic Market) ganhou notoriedade, especialmente em filmes como "Velozes e Furiosos", onde carros japoneses tunados são celebrados.</p>
+                </div>
+            </div>
+            <div class="item">
+                <img src="Imagens/coelhos.jpg" alt="Coelhos" />
+                <div class="text-content">
+                    <h3>Okunoshima</h3>
+                    <p>A Okunoshima, conhecida como "Ilha dos Coelhos", é uma pequena ilha no Japão onde centenas de coelhos vivem livres e interagem com os turistas. A ilha foi originalmente usada como campo de experimentação para armas químicas durante a Segunda Guerra Mundial, mas hoje é um destino turístico popular.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Descubra o Japão. Desenvolvido por Gustavo.</p>
+    </footer>
+</body>
+</html>
